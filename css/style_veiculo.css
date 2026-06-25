@@ -10,7 +10,7 @@ h1 {
     }
     
    h1, h3 {
-    text-align: center;
+    text-align: left;
    }
    label, input{
     display: block;
